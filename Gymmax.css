@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* GRID UTAMA */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "navbar"
+    "content"
+    "footer";
+}
+
+/* HEADER */
+.header {
+  grid-area: header;
+  background: linear-gradient(to right, orange, #ff6600);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* NAVBAR */
+.navbar {
+  grid-area: navbar;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  background: #222;
+  padding: 12px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: orange;
+}
+
+/* CONTENT */
+.content {
+  grid-area: content;
+  padding: 20px;
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  background: url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74') center/cover;
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+/* CARD */
+.city-card {
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 10px;
+  display: grid;
+  gap: 10px;
+}
+
+.city-card select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.info {
+  font-size: 13px;
+  color: gray;
+}
+
+/* FEATURES */
+.features {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* FOOTER */
+.footer {
+  grid-area: footer;
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
